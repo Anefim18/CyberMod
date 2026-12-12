@@ -1,0 +1,36 @@
+# Only release documentation, source and public screenshots belong in Git.
+/*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/Source/
+!/Release/
+/Release/*
+!/Release/Быстрый старт.md
+!/Release/SHA256.txt
+!/docs/
+/docs/*
+!/docs/catalog.jpeg
+!/docs/reader.jpeg
+
+# Local profiles, downloads and build output
+.work/
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.spec
+build/
+dist/
+.env
+.env.*
+*.log
+*.exe
+*.zip
+*.7z
+*.rar
+*.pem
+*.key
+config.json
+installed.json
+log.txt
