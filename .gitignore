@@ -12,6 +12,8 @@
 /docs/*
 !/docs/catalog.jpeg
 !/docs/reader.jpeg
+!/docs/README.ru.md
+!/docs/README.uk.md
 
 # Local profiles, downloads and build output
 .work/
